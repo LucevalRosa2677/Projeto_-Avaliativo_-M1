@@ -1,0 +1,9 @@
+
+# Ocultar arquivos de dados pesados ou sensíveis
+*.csv
+*.xlsx
+
+# Ocultar pastas virtuais do Python (se você usar)
+venv/
+.venv/
+__pycache__/
