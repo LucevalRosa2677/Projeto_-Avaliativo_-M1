@@ -1,3 +1,6 @@
+# Ocultar configurações locais de editor/IDE
+.vscode/
+.idea/
 
 # Ocultar arquivos de dados pesados ou sensíveis
 *.csv
