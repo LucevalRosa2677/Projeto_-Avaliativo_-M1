@@ -5,3 +5,5 @@
 venv/
 .venv/
 __pycache__
+# Ocultar PDFs gerados localmente (ex: roteiro do vídeo)
+*.pdf
