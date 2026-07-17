@@ -1,12 +1,7 @@
-# Ocultar configurações locais de editor/IDE
-.vscode/
-.idea/
-
 # Ocultar arquivos de dados pesados ou sensíveis
 *.csv
 *.xlsx
-
-# Ocultar pastas virtuais do Python (se você usar)
+# Ocultar pastas virtuais do Python 
 venv/
 .venv/
-__pycache__/
+__pycache__
