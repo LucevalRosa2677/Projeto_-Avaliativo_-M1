@@ -45,7 +45,7 @@ Foram testadas 4 configurações de cada algoritmo, comparando métricas de Trei
 
 Em um negócio de recorrência como e-commerce, um **Falso Negativo (perder o cliente sem agir)** tende a ser muito mais custoso do que um **Falso Positivo (dar um cupom para quem ficaria de qualquer forma)** — o primeiro implica perder todo o valor futuro do cliente (LTV) e arcar com o alto custo de aquisição de um substituto; o segundo tem custo pequeno, conhecido e limitado ao valor do cupom.
 
-Ainda assim, recomendamos colocar em produção a **Árvore de Decisão (`max_depth=None`)**, pois:
+Ainda assim, recomenda-se colocar em produção a **Árvore de Decisão (`max_depth=None`)**, pois:
 
 1. Já cobre **91,1%** dos clientes que realmente cancelariam (recall alto), perdendo apenas 10 clientes a mais que o KNN em 190 casos reais de churn.
 2. Tem **melhor equilíbrio geral** (F1 = 0,872) e desperdiça menos de um terço dos cupons em comparação ao KNN (34 vs. 110 Falsos Positivos), preservando muito mais margem.
